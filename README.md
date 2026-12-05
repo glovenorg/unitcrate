@@ -8,6 +8,7 @@ Android permissions** and collects **no personal data**.
 - Privacy policy: <https://glovenorg.github.io/unitcrate/privacy-policy.html>
 - Play data-safety notes: [`docs/data-safety.md`](docs/data-safety.md)
 - Store listing copy: [`store-assets/store-listing.md`](store-assets/store-listing.md)
+- Play Console submission steps: [`store-assets/PLAY-CONSOLE-CHECKLIST.md`](store-assets/PLAY-CONSOLE-CHECKLIST.md)
 
 ## Features
 
@@ -70,7 +71,7 @@ at full size before uploading.
 | `lib/units.dart` | Unit definitions, conversion maths, parsing and formatting |
 | `lib/main.dart` | App shell, theme and category home screen |
 | `lib/converter_page.dart` | Converter screen and quick reference table |
-| `lib/about_page.dart` | About, privacy summary and support links |
+| `lib/about_page.dart` | About, tappable privacy policy, support and source links |
 | `test/units_test.dart` | Conversion, formatting and parsing tests |
 | `test/widget_test.dart` | Home, conversion and swap widget tests |
 | `test/screenshots_test.dart` | Store screenshot generator (tagged `screenshots`) |

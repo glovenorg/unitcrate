@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 const String appVersion = '1.0.0';
 const String policyUrl = 'https://glovenorg.github.io/unitcrate/privacy-policy.html';
@@ -75,14 +76,11 @@ class AboutPage extends StatelessWidget {
             title: 'Privacy policy',
             children: <Widget>[
               Text(
-                'The full policy is published here and linked from the Google Play listing:',
+                'Tap to read the full policy (also linked from the Google Play listing):',
                 style: TextStyle(fontSize: 13.5, color: scheme.onSurfaceVariant),
               ),
               const SizedBox(height: 8),
-              const SelectableText(
-                policyUrl,
-                style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
-              ),
+              const _LinkText(policyUrl),
               const SizedBox(height: 12),
               Text(
                 'Summary: UnitCrate performs every conversion on your device. '
@@ -112,10 +110,7 @@ class AboutPage extends StatelessWidget {
                 style: TextStyle(fontSize: 13.5, color: scheme.onSurfaceVariant),
               ),
               const SizedBox(height: 8),
-              const SelectableText(
-                supportUrl,
-                style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
-              ),
+              const _LinkText(supportUrl),
             ],
           ),
           _Section(
@@ -126,10 +121,7 @@ class AboutPage extends StatelessWidget {
                 style: TextStyle(fontSize: 13.5, color: scheme.onSurfaceVariant),
               ),
               const SizedBox(height: 8),
-              const SelectableText(
-                repoUrl,
-                style: TextStyle(fontSize: 13.5, fontWeight: FontWeight.w600),
-              ),
+              const _LinkText(repoUrl),
             ],
           ),
           const SizedBox(height: 8),
@@ -140,6 +132,53 @@ class AboutPage extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+class _LinkText extends StatelessWidget {
+  const _LinkText(this.url);
+
+  final String url;
+
+  Future<void> _open(BuildContext context) async {
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    bool opened = false;
+    try {
+      opened = await launchUrl(
+        Uri.parse(url),
+        mode: LaunchMode.externalApplication,
+      );
+    } on Exception {
+      opened = false;
+    }
+    if (!opened && messenger != null) {
+      messenger.showSnackBar(SnackBar(content: Text('Could not open $url')));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(6),
+        onTap: () => _open(context),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 3),
+          child: Text(
+            url,
+            style: TextStyle(
+              fontSize: 13.5,
+              fontWeight: FontWeight.w600,
+              color: scheme.primary,
+              decoration: TextDecoration.underline,
+              decorationColor: scheme.primary,
+            ),
+          ),
+        ),
       ),
     );
   }
