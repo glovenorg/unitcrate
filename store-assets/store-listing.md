@@ -23,10 +23,10 @@ UnitCrate is built for privacy. Every conversion happens on your device, and the
 Tools
 
 ## Contact email
-148562685+ahmedmaache@users.noreply.github.com
+365042027+glovenorg@users.noreply.github.com
 
 ## Privacy policy URL
-https://ahmedmaache.github.io/unitcrate/privacy-policy.html
+https://glovenorg.github.io/unitcrate/privacy-policy.html
 
 ---
 Replace this draft with copy that accurately describes the shipped app.

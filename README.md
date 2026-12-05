@@ -5,7 +5,7 @@ mass, temperature, volume, area, speed, time and digital data, and it asks for *
 Android permissions** and collects **no personal data**.
 
 - Package ID: `com.ahmedmaache.unitcrate`
-- Privacy policy: <https://ahmedmaache.github.io/unitcrate/privacy-policy.html>
+- Privacy policy: <https://glovenorg.github.io/unitcrate/privacy-policy.html>
 - Play data-safety notes: [`docs/data-safety.md`](docs/data-safety.md)
 - Store listing copy: [`store-assets/store-listing.md`](store-assets/store-listing.md)
 
@@ -79,4 +79,4 @@ at full size before uploading.
 
 ## Contact
 
-AHMED MAACHE - <https://github.com/ahmedmaache/unitcrate/issues>
+AHMED MAACHE - <https://github.com/glovenorg/unitcrate/issues>

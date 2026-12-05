@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 const String appVersion = '1.0.0';
-const String policyUrl = 'https://ahmedmaache.github.io/unitcrate/privacy-policy.html';
-const String repoUrl = 'https://github.com/ahmedmaache/unitcrate';
-const String supportUrl = 'https://github.com/ahmedmaache/unitcrate/issues';
+const String policyUrl = 'https://glovenorg.github.io/unitcrate/privacy-policy.html';
+const String repoUrl = 'https://github.com/glovenorg/unitcrate';
+const String supportUrl = 'https://github.com/glovenorg/unitcrate/issues';
 
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
