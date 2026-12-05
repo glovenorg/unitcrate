@@ -1,0 +1,33 @@
+﻿{
+    "appName":  "UnitCrate",
+    "packageId":  "com.ahmedmaache.unitcrate",
+    "developerName":  "AHMED MAACHE",
+    "contactEmail":  "148562685+ahmedmaache@users.noreply.github.com",
+    "supportUrl":  "https://github.com/ahmedmaache/unitcrate/issues",
+    "website":  "https://glovenorg.github.io/unitcrate",
+    "repo":  "glovenorg/unitcrate",
+    "repoName":  "unitcrate",
+    "tagline":  "Fast, offline unit converter. No ads, no tracking.",
+    "description":  "UnitCrate is a fast, offline unit converter for everyday measurements. Convert length, mass, temperature, volume, area, speed, time and digital data in a clean interface that works without an internet connection.\n\n- Eight categories and 65 units\n- Instant results as you type\n- Swap units with one tap\n- Copy results to the clipboard\n- Light and dark themes\n- No account, no ads, no analytics, no tracking\n- No Android permissions requested\n\nUnitCrate is built for privacy. Every conversion happens on your device, and the app does not collect or share any personal data. It is a handy tool for students, cooks, travellers, engineers and anyone who needs a quick, reliable conversion.",
+    "primaryColor":  "#0D9488",
+    "accentColor":  "#F59E0B",
+    "iconStyle":  "swap",
+    "locale":  "en-US",
+    "category":  "Tools",
+    "contentRating":  "Everyone",
+    "targetSdk":  36,
+    "minSdk":  24,
+    "dataCollection":  {
+                           "accounts":  false,
+                           "analytics":  false,
+                           "advertising":  false,
+                           "purchases":  false,
+                           "crashReports":  false,
+                           "pushNotifications":  false,
+                           "location":  false,
+                           "camera":  false,
+                           "microphone":  false,
+                           "contacts":  false,
+                           "files":  false
+                       }
+}

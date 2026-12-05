@@ -1,0 +1,6 @@
+tags:
+  # Store screenshots are generated artifacts, not assertions. Skip them in a
+  # normal test run; regenerate with:
+  #   flutter test --update-goldens --run-skipped -t screenshots
+  screenshots:
+    skip: "run explicitly with --run-skipped -t screenshots --update-goldens"
